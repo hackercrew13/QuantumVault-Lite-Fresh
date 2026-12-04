@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-void: #070a12;
+  --color-panel: #0d1422;
+  --color-panel-light: #121d30;
+  --color-electric: #5277ff;
+  --color-cyan-glow: #35d9f5;
+  --color-violet-glow: #9b72ff;
+}
+
+:root {
+  font-family: var(--font-body);
+  color: #edf3ff;
+  background: #070a12;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 15% 0%, #18264b55, transparent 40%),
+    radial-gradient(ellipse at 90% 20%, #152b3e44, transparent 35%),
+    #070a12;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #5277ff66;
+  color: white;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(18, 29, 48, 0.88),
+    rgba(10, 16, 29, 0.82)
+  );
+  border: 1px solid rgba(148, 170, 220, 0.12);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.2);
+}
+
+.text-gradient {
+  background: linear-gradient(100deg, #ffffff, #72cfff 55%, #9b72ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glow-blue {
+  box-shadow: 0 0 35px rgba(82, 119, 255, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
